@@ -35,3 +35,5 @@ npm run release:check
 7. Complete the launch checklist in [`docs/test-plan.md`](docs/test-plan.md), [`docs/support.md`](docs/support.md), [`docs/permissions.md`](docs/permissions.md), [`docs/aws-deploy.md`](docs/aws-deploy.md), and [`infra/aws/pausetab-deploy-policy.json`](infra/aws/pausetab-deploy-policy.json).
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
